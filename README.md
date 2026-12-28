@@ -1,14 +1,56 @@
-### Hi I'm Abdulla Al Noman 👋
+<div align="center">
 
+# Hi, I'm Abdulla Al Noman
 
-Here are some ideas to get you started:
+**Flutter Developer · Mobile UI & Cross-Platform App Engineer**
 
-- 🔭 I’m currently working on Flutter 
-- 🌱 I’m currently learning Flutter, JAVA
-- 👯 I’m looking to collaborate on Tech company 
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about Flutter
-- 📫 How to reach me: https://noman.hibee.bd/
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building clean, fast, production-ready mobile apps with Flutter, Dart & Firebase.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-noman.hibee.bd-0080C0?style=flat-square&logo=google-chrome&logoColor=white)](https://noman.hibee.bd/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdulla_Al_Noman-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-al-noman-/)
+[![Google Play](https://img.shields.io/badge/Google_Play-Flutter_Book-01875F?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.abdullaalnoman.flutterbook)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nomancomilla33@gmail.com)
+
+</div>
+
+---
+
+### Featured App
+
+#### Flutter Book — Interactive Flutter Handbook *(Published on Google Play)*
+
+An offline-first Flutter & Dart learning companion built for developers who want live previews, clean source code, and real-world architecture patterns in one place.
+
+- **100+ Interactive Widgets:** Live running output paired side-by-side with syntax-highlighted Dart code and official documentation links.
+- **15 Full-App UI Kits & Modern Showcases:** Multi-screen flows across Fintech, AI Assistant, EdTech, Telehealth, Smart Home, E-Commerce, Fitness, and Travel.
+- **Architecture & Integrations:** Hands-on demos covering Provider, Riverpod, BLoC, GetX, REST APIs, Local JSON, Firebase, and On-Device Google ML Kit.
+- **Quality & Practice:** Interactive Edge-Case & Widget/Golden Testing labs, topic quizzes, bookmarks, and learning progress tracking.
+
+> **[Download Flutter Book on Google Play →](https://play.google.com/store/apps/details?id=com.abdullaalnoman.flutterbook)**
+
+---
+
+### Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Mobile & UI** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Material 3](https://img.shields.io/badge/Material_3-4285F4?style=flat-square&logo=materialdesign&logoColor=white) |
+| **State & Architecture** | ![BLoC](https://img.shields.io/badge/BLoC-0080C0?style=flat-square) ![Riverpod](https://img.shields.io/badge/Riverpod-2563EB?style=flat-square) ![Provider](https://img.shields.io/badge/Provider-0D9488?style=flat-square) ![GetX](https://img.shields.io/badge/GetX-7C3AED?style=flat-square) |
+| **Backend & Services** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![REST API](https://img.shields.io/badge/REST_APIs-334155?style=flat-square) ![ML Kit](https://img.shields.io/badge/Google_ML_Kit-4285F4?style=flat-square&logo=google&logoColor=white) ![AdMob](https://img.shields.io/badge/AdMob-EA4335?style=flat-square&logo=googleadmob&logoColor=white) |
+| **Tools & Release** | ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Google Play](https://img.shields.io/badge/Play_Console-01875F?style=flat-square&logo=googleplay&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+
+---
+
+### What I Focus On
+
+- Designing responsive, smooth Flutter interfaces that hold up across small screens, dark mode, and large font scaling.
+- Shipping maintainable production Android apps end-to-end: architecture, local persistence, Firebase, AdMob, and Google Play releases.
+- Writing clean, modular Dart code backed by automated widget & layout smoke tests.
+
+---
+
+### Connect
+
+- **Portfolio:** [noman.hibee.bd](https://noman.hibee.bd/)
+- **LinkedIn:** [linkedin.com/in/abdulla-al-noman-](https://www.linkedin.com/in/abdulla-al-noman-/)
+- **Email:** [nomancomilla33@gmail.com](mailto:nomancomilla33@gmail.com)

@@ -26,7 +26,7 @@ An offline-first Flutter & Dart learning companion built for developers who want
 - **Architecture & Integrations:** Hands-on demos covering Provider, Riverpod, BLoC, GetX, REST APIs, Local JSON, Firebase, and On-Device Google ML Kit.
 - **Quality & Practice:** Interactive Edge-Case & Widget/Golden Testing labs, topic quizzes, bookmarks, and learning progress tracking.
 
-> **[Download Flutter Book on Google Play →](https://play.google.com/store/apps/details?id=com.abdullaalnoman.flutterbook)**
+> **[Download on Google Play →](https://play.google.com/store/apps/details?id=com.abdullaalnoman.flutterbook)** &nbsp;·&nbsp; **[View Showcase & Changelog →](https://github.com/Abdulla-Noman/Flutter_Book_Apps)**
 
 ---
 

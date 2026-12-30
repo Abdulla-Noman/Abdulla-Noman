@@ -9,6 +9,7 @@ Building clean, fast, production-ready mobile apps with Flutter, Dart & Firebase
 [![Portfolio](https://img.shields.io/badge/Portfolio-noman.hibee.bd-0080C0?style=flat-square&logo=google-chrome&logoColor=white)](https://noman.hibee.bd/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdulla_Al_Noman-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-al-noman-/)
 [![Google Play](https://img.shields.io/badge/Google_Play-Flutter_Book-01875F?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.abdullaalnoman.flutterbook)
+[![pub.dev](https://img.shields.io/badge/pub.dev-edge__swipe__tab-0175C2?style=flat-square&logo=dart&logoColor=white)](https://pub.dev/packages/edge_swipe_tab)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nomancomilla33@gmail.com)
 
 </div>
@@ -27,6 +28,15 @@ An offline-first Flutter & Dart learning companion built for developers who want
 - **Quality & Practice:** Interactive Edge-Case & Widget/Golden Testing labs, topic quizzes, bookmarks, and learning progress tracking.
 
 > **[Download on Google Play →](https://play.google.com/store/apps/details?id=com.abdullaalnoman.flutterbook)** &nbsp;·&nbsp; **[View Showcase & Changelog →](https://github.com/Abdulla-Noman/Flutter_Book_Apps)**
+
+---
+
+### Open-Source Flutter Packages & Tools
+
+| Project | What it solves | Links |
+| :--- | :--- | :--- |
+| **[edge_swipe_tab](https://github.com/Abdulla-Noman/edge_swipe_tab)** | Zero-dependency Flutter package fixing nested scroll vs. `TabBarView` / `PageView` swipe conflicts on Android (`ClampingScrollPhysics`) & iOS (`BouncingScrollPhysics`), with RTL-aware pull indicator and widget tests. | [pub.dev](https://pub.dev/packages/edge_swipe_tab) · [Live Demo](https://abdulla-noman.github.io/edge_swipe_tab/) |
+| **[flutter_edge_lab](https://github.com/Abdulla-Noman/flutter_edge_lab)** | Interactive Flutter Web UI stress-testing workbench for `200%` text scaling, `320dp` narrow screens, RTL mirroring, Android 15/16 edge-to-edge insets, CVD vision simulation, and 3-pass golden test snippet generation. | [Repo](https://github.com/Abdulla-Noman/flutter_edge_lab) · [Live Demo](https://abdulla-noman.github.io/flutter_edge_lab/) |
 
 ---
 
